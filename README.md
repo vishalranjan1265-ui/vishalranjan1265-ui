@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Vishal Ranjan | AI Engineer
 
+<img src="Vishal%20Ranjan.jpeg" width="300" alt="Vishal Ranjan">
+
 ---
 
 ### 🚀 About Me
