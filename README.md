@@ -1,49 +1,21 @@
-# 👋 Hi, I'm Vishal Ranjan | AI Engineer
+# 💫 About Me:
+# 👋 Hi, I'm Vishal Ranjan | AI Engineer<br><br><img src="Vishal%20Ranjan.jpeg" width="300" alt="Vishal Ranjan"><br><br>---<br><br>### 🚀 About Me<br>I am an **AI Engineer** specializing in production-grade Intelligent Systems, Retrieval-Augmented Generation (RAG) ecosystems, and complex Agentic Workflows. I bridge the gap between core systems software engineering and modern LLMOps to deploy deterministic, observable, and low-latency AI backends.<br><br>---<br><br>### 🛠️ Technical Skill Matrix<br><br>#### 1. Core Engineering & Backend Foundations<br>*   **Languages & Concurrency:** Advanced Python, Object-Oriented Programming (OOP), and Asynchronous Patterns (`async`/`await` patterns for highly parallel workflows).<br>*   **Data Manipulation & Databases:** Relational Data Modeling, Advanced SQL Querying, Pandas, and Exploratory Data Analysis (EDA).<br>*   **API Development:** High-performance REST APIs built with **FastAPI**, robust request validation, and optimized JSON payload handling.<br><br>#### 2. Machine Learning & Core AI Foundations<br>*   **Classical ML & Deep Learning:** Supervised/Unsupervised learning algorithms, mathematical intuition, cross-validation metrics, Perceptron geometry, ANNs, and backpropagation.<br>*   **Transformers & LLMs:** Tokenization algorithms, vector embedding spaces, self-attention mechanics, encoder-decoder architectures, pretraining pipelines, and instruction tuning.<br><br>#### 3. Production RAG & Evaluation Frameworks<br>*   **Retrieval Systems:** Document parsing, strategic text splitting (chunking), vector indexing, and dense semantic retrieval.<br>*   **Search Optimization:** Hybrid Search architectures (combining BM25 keyword matching with dense vector search) and Cross-Encoder Rerankers.<br>*   **RAG Evals:** Metric-driven validation evaluating context relevance, groundedness, answer correctness, and strict safety validation.<br><br>#### 4. AI Agents & Agentic Workflows<br>*   **Orchestration:** Stateful multi-agent systems, cyclic execution graphs, and conditional decision edges using **LangGraph**.<br>*   **Capabilities & Tools:** Native function calling, short/long-term memory persistence, browser-use automation, and Telegram/SerpAPI integration.<br>*   **Next-Gen Engineering:** Model Context Protocol (MCP) implementations, Loop & Harness engineering for automated agent evaluations, and CLI workflows via Claude Code.<br><br>#### 5. Model Specialization & Fine-Tuning<br>*   **PEFT:** Domain adaptation, Low-Rank Adaptation (**LoRA**), and 4-bit Quantized LoRA (**QLoRA**).<br>*   **Quantization & Serving:** GGUF/AWQ checkpoint management and low-latency production endpoint configurations.<br><br>#### 6. Production Engineering & LLMOps<br>*   **Infrastructure & Deployment:** Microservices containerization using **Docker**, Multi-Cloud compute provisioning, VPC networking, and IAM security across **AWS**.<br>*   **Traffic & Safety Management:** Centralized LLM gateways (**LiteLLM**, Mesh API), model failovers, strict output schemas, and PII redaction via **Guardrails AI**.<br>*   **Observability:** **OpenTelemetry** instrumentation, span/trace inspection, tool-call tracking, latency reduction, and token cost budgeting.<br><br>---<br><br>### 📂 Core Projects<br>#### 1. Production RAG System (VeriDoc)<br>#### 2. Local SLM (EdgeBench)<br>#### 3. AI Observability (TraceGate)<br>#### 4. PEFT & Alignment (LoRAExtract)<br>#### 5. Multimodal streaming (DuplexStream)<br>
 
-<img src="Vishal%20Ranjan.jpeg" width="300" alt="Vishal Ranjan">
 
----
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Vishalranjan1265-ui&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Vishalranjan1265-ui&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Vishalranjan1265-ui&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### 🚀 About Me
-I am an **AI Engineer** specializing in production-grade Intelligent Systems, Retrieval-Augmented Generation (RAG) ecosystems, and complex Agentic Workflows. I bridge the gap between core systems software engineering and modern LLMOps to deploy deterministic, observable, and low-latency AI backends.
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
----
-
-### 🛠️ Technical Skill Matrix
-
-#### 1. Core Engineering & Backend Foundations
-*   **Languages & Concurrency:** Advanced Python, Object-Oriented Programming (OOP), and Asynchronous Patterns (`async`/`await` patterns for highly parallel workflows).
-*   **Data Manipulation & Databases:** Relational Data Modeling, Advanced SQL Querying, Pandas, and Exploratory Data Analysis (EDA).
-*   **API Development:** High-performance REST APIs built with **FastAPI**, robust request validation, and optimized JSON payload handling.
-
-#### 2. Machine Learning & Core AI Foundations
-*   **Classical ML & Deep Learning:** Supervised/Unsupervised learning algorithms, mathematical intuition, cross-validation metrics, Perceptron geometry, ANNs, and backpropagation.
-*   **Transformers & LLMs:** Tokenization algorithms, vector embedding spaces, self-attention mechanics, encoder-decoder architectures, pretraining pipelines, and instruction tuning.
-
-#### 3. Production RAG & Evaluation Frameworks
-*   **Retrieval Systems:** Document parsing, strategic text splitting (chunking), vector indexing, and dense semantic retrieval.
-*   **Search Optimization:** Hybrid Search architectures (combining BM25 keyword matching with dense vector search) and Cross-Encoder Rerankers.
-*   **RAG Evals:** Metric-driven validation evaluating context relevance, groundedness, answer correctness, and strict safety validation.
-
-#### 4. AI Agents & Agentic Workflows
-*   **Orchestration:** Stateful multi-agent systems, cyclic execution graphs, and conditional decision edges using **LangGraph**.
-*   **Capabilities & Tools:** Native function calling, short/long-term memory persistence, browser-use automation, and Telegram/SerpAPI integration.
-*   **Next-Gen Engineering:** Model Context Protocol (MCP) implementations, Loop & Harness engineering for automated agent evaluations, and CLI workflows via Claude Code.
-
-#### 5. Model Specialization & Fine-Tuning
-*   **PEFT:** Domain adaptation, Low-Rank Adaptation (**LoRA**), and 4-bit Quantized LoRA (**QLoRA**).
-*   **Quantization & Serving:** GGUF/AWQ checkpoint management and low-latency production endpoint configurations.
-
-#### 6. Production Engineering & LLMOps
-*   **Infrastructure & Deployment:** Microservices containerization using **Docker**, Multi-Cloud compute provisioning, VPC networking, and IAM security across **AWS**.
-*   **Traffic & Safety Management:** Centralized LLM gateways (**LiteLLM**, Mesh API), model failovers, strict output schemas, and PII redaction via **Guardrails AI**.
-*   **Observability:** **OpenTelemetry** instrumentation, span/trace inspection, tool-call tracking, latency reduction, and token cost budgeting.
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Vishalranjan1265-ui&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Vishalranjan1265-ui&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### 📂 Core Projects
-#### 1. Production RAG System (VeriDoc)
-#### 2. Local SLM (EdgeBench)
-#### 3. AI Observability (TraceGate)
-#### 4. PEFT & Alignment (LoRAExtract)
-#### 5. Multimodal streaming (DuplexStream)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
