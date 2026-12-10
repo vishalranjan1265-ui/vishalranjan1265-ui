@@ -50,13 +50,13 @@ I am an **AI Engineer** specializing in production-grade Intelligent Systems, Re
 
 ##### 💻 Tech Stack
 <p align="left">
-  <img src="docker%20logo.webp" alt="Docker"/>
-  <img src="python%20logo.webp" alt="Python"/>
-  <img src="FastAPI%20Logo.htm" alt="FastAPI"/>
-  <img src="AWS%20logo.webp" alt="AWS"/>
+  <img src="docker%20logo.webp" alt="Docker" width="150"/>
+  <img src="python%20logo.webp" alt="Python" width="150"/>
+  <img src="FastAPI%20Logo.htm" alt="FastAPI" width="150"/>
+  <img src="AWS%20logo.webp" alt="AWS" width="150"/>
 </p>
 
 #### ✍️ Random Dev Quote
 <p align="left">
-  <img src="dev%20quotes" alt="Dev Joke" />
+  <img src="dev%20quotes.webp" alt="Dev Joke" />
 </p>
