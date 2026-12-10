@@ -48,15 +48,3 @@ I am an **AI Engineer** specializing in production-grade Intelligent Systems, Re
 #### 4. PEFT & Alignment (LoRAExtract)
 #### 5. Multimodal streaming (DuplexStream)
 
-##### 💻 Tech Stack
-<p align="left">
-  <img src="docker%20logo.webp" alt="Docker" width="150"/>
-  <img src="python%20logo.webp" alt="Python" width="150"/>
-  <img src="FastAPI%20Logo.htm" alt="FastAPI" width="150"/>
-  <img src="AWS%20logo.webp" alt="AWS" width="150"/>
-</p>
-
-#### ✍️ Random Dev Quote
-<p align="left">
-  <img src="dev%20quotes.webp" alt="Dev Joke" />
-</p>
