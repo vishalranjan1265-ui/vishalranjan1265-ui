@@ -48,3 +48,27 @@ I am an **AI Engineer** specializing in production-grade Intelligent Systems, Re
 #### 4. PEFT & Alignment (LoRAExtract)
 #### 5. Multimodal streaming (DuplexStream)
 
+##### 💻 Tech Stack
+<p align="left">
+  <img src="https://shields.io" alt="Docker"/>
+  <img src="https://shields.io" alt="Python"/>
+  <img src="https://shields.io" alt="Kubernetes"/>
+  <img src="https://shields.io" alt="AWS"/>
+  <img src="https://shields.io" alt="OpenTelemetry"/>
+</p>
+
+#### 📊 GitHub Stats
+<p align="left">
+  <img src="https://vercel.app" alt="GitHub Stats" width="48%" />
+  <img src="https://vercel.app" alt="Top Languages" width="48%" />
+</p>
+
+#### ✍️ Random Dev Quote
+<p align="left">
+  <img src="https://vercel.app" alt="Dev Joke" />
+</p>
+
+#### 🔝 Top Contributed Repo
+<p align="left">
+  <img src="https://vercel.app" alt="Top Repo" />
+</p>
